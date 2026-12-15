@@ -5,7 +5,7 @@
 Aku mahasiswa Informatika di Politeknik Negeri Banyuwangi. Aku membangun aplikasi web dengan AI, SaaS multi-tenant, dan e-commerce.
 
 📍 Banyuwangi, Jawa Timur  
-🌐 [Website Portofolio](https://aditya.kind.web.id) · [Repo Portofolio](https://github.com/Adityamewmew/porto-adit)
+🌐 [Website Portofolio](https://aditya.kind.web.id) 
 
 ## Proyek Pilihan
 
